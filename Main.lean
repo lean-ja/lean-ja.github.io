@@ -12,6 +12,8 @@ def leanJa : Site := site LeanJa.Home /
   static "favicon.png" ← "static/favicon.png"
   static "style.css" ← "static/style.css"
   static "toc.js" ← "static/toc.js"
+  static "robots.txt" ← "static/robots.txt"
+  static "sitemap.xml" ← "static/sitemap.xml"
 
 def main (args : List String) : IO UInt32 :=
   blogMain LeanJa.theme leanJa (options := "--output" :: "public" :: args)
