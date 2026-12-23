@@ -1,17 +1,23 @@
-+++
-title = "Links"
-description = "リンク集"
-weight = 1
-+++
+import VersoBlog
 
-## 団体トップページやコミュニティ
+open Verso Genre Blog
+
+#doc (Page) "リンク集" =>
+
+# 団体トップページやコミュニティ
+%%%
+htmlId := some "tuan-ti-totupupeziyakomiyunitei"
+%%%
 
 * [Lean Theorem Prover](https://leanprover.github.io/) Lean の公式サイト。
 * [Lean Community](https://leanprover-community.github.io/) Lean のコミュニティ。
 * [Lean Prover Zulip Chat](https://leanprover.zulipchat.com/) Lean について何でも質問できる公式のフォーラム。
 * [lean-ja](https://discord.gg/qR5hqRGj3N***) 日本語コミュニティ lean-ja のディスコードサーバ。 (スパム除けのためにURLを変更しています。末尾の `***` を削除してください)
 
-## ライブラリやツール
+# ライブラリやツール
+%%%
+htmlId := some "raiburariyaturu"
+%%%
 
 * [Mathlib4](https://github.com/leanprover-community/mathlib4) Lean で大学の学部程度の数学を実装したライブラリ。
 * [Lean4 VSCode 拡張機能](https://github.com/leanprover/vscode-lean4) Lean4 のための VSCode 拡張機能。
@@ -19,7 +25,10 @@ weight = 1
 * [Moogle](https://www.moogle.ai/) 自然言語で Mathlib から定理や定義が検索できるツール。
 * [Lean4 Web](https://live.lean-lang.org/) ブラウザ上で Lean が実行できるプレイグラウンド。
 
-## ドキュメントや教材など
+# ドキュメントや教材など
+%%%
+htmlId := some "dokiyumentoyajiao-cai-nado"
+%%%
 
 * [Theorem Proving in Lean 4](https://leanprover.github.io/theorem_proving_in_lean4) Lean 4の定理証明支援系としての側面に焦点を当てた公式チュートリアルテキストです。
 * [Lean Manual](https://leanprover.github.io/lean4/doc/) Lean 言語の公式ドキュメント。
@@ -29,7 +38,10 @@ weight = 1
 * [Natural Number Game 4](https://adam.math.hhu.de/#/g/hhu-adam/NNG4) Lean を使い、ペアノの公理から始めて自然数の基本的な性質を証明する初心者向けブラウザゲーム。
 * [Courses using Lean](https://leanprover-community.github.io/teaching/courses.html) Lean を題材とした講義のリスト。
 
-## 日本語リソース
+# 日本語リソース
+%%%
+htmlId := some "ri-ben-yu-risosu"
+%%%
 
 * [Theorem Proving in Lean 4 日本語訳](https://aconite-ac.github.io/theorem_proving_in_lean4_ja/) Theorem Proving in Lean 4 の有志による日本語訳です。
 * [Leanのインストール方法・elanとLakeの使い方](https://aconite-ac.github.io/how_to_install_lean/) Leanのインストール方法・elanとLakeの使い方をまとめた有志による資料。

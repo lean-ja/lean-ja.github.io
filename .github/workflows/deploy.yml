@@ -1,6 +1,5 @@
 name: Build and deploy GH Pages
 
-# On every push this script is executed
 on:
   push:
     branches:
@@ -19,12 +18,11 @@ jobs:
     if: github.ref == 'refs/heads/main'
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
-      - name: build zola
-        uses: shalzz/zola-deploy-action@v0.17.2
-        env:
-          BUILD_DIR: .
-          BUILD_ONLY: true
+        uses: actions/checkout@v6
+      - name: build lean
+        uses: leanprover/lean-action@v1
+      - name: Generate the site with Verso
+        run: lake exe site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

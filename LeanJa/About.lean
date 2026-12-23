@@ -1,8 +1,8 @@
-+++
-title = "About"
-description = "私たちについて"
-weight = 2
-+++
+import VersoBlog
+
+open Verso Genre Blog
+
+#doc (Page) "私たちについて" =>
 
 lean-ja は、Lean に関する情報の交換と集積を目的とした日本語コミュニティです。
 
