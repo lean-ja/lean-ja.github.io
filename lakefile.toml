@@ -1,0 +1,15 @@
+name = "lean-ja"
+defaultTargets = ["site"]
+
+[[require]]
+name = "verso"
+git = "https://github.com/leanprover/verso"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "LeanJa"
+globs = ["LeanJa.+"]
+
+[[lean_exe]]
+name = "site"
+root = "Main"
